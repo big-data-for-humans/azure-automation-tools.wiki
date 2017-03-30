@@ -6,8 +6,6 @@ schema: 2.0.0
 ---
 -->
 
-# Add-VariableDefinition
-
 ## SYNOPSIS
 
 Adds a variable defintion to an assets file

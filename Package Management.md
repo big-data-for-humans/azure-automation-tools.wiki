@@ -1,9 +1,9 @@
 # Package Management
 
-[Add-VariableDefinition](.\PackageManagment.Add-VariableDefinition.md)
-[PackageManagment.Get-PackageOption](.\PackageManagment.Get-PackageOption.md)
-[PackageManagment.Get-PackagePath](.\PackageManagment.Get-PackagePath.md)
-[PackageManagment.Get-WorkingFolder](.\PackageManagment.Get-WorkingFolder.md)
-[PackageManagment.Get-WorkingPackage](.\PackageManagment.Get-WorkingPackage.md)
-[PackageManagment.Package-Management](.\PackageManagment.Package-Management.md)
-[PackageManagment.Publish-AutomationPackage](.\PackageManagment.Publish-AutomationPackage.md)
+- [Add-VariableDefinition](Add‒VariableDefinition.md)
+- [Get-PackageOption](Get‒PackageOption.md)
+- [Get-PackagePath](Get‒PackagePath.md)
+- [Get-WorkingFolder](Get‒WorkingFolder.md)
+- [Get-WorkingPackage](Get‒WorkingPackage.md)
+- [Package-Management](Package‒Management.md)
+- [Publish-AutomationPackage](Publish‒AutomationPackage.md)

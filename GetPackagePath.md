@@ -4,7 +4,7 @@ online version:
 schema: 2.0.0
 ---
 
-# Get-PackagePath
+# Get-AatPackagePath
 
 ## SYNOPSIS
 {{Fill in the Synopsis}}

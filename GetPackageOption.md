@@ -4,7 +4,7 @@ online version:
 schema: 2.0.0
 ---
 
-# Get-PackageOption
+# Get-AatPackageOption
 
 ## SYNOPSIS
 Gets the current package options

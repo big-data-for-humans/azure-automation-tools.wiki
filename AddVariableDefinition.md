@@ -6,7 +6,7 @@ schema: 2.0.0
 ---
 -->
 
-# Add-VariableDefinition
+# Add-AatVariableDefinition
 
 ## SYNOPSIS
 

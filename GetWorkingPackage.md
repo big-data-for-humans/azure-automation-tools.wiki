@@ -4,32 +4,30 @@ online version:
 schema: 2.0.0
 ---
 
-# Get-WorkingFolder
+# Get-AatWorkingPackage
 
 ## SYNOPSIS
-Gets the working folder for packages
+Gets the working package.
 
 ## SYNTAX
 
 ```
-Get-WorkingFolder
+Get-WorkingPackage
 ```
 
 ## DESCRIPTION
-Gets the working folder for packages. 
-This defaults to the the current working folder, 
-unless explicitly set using Set-AatWorkingFolder
+Gets the working package, or if none has been set returns the first folder in
+the working package folder (i.e.
+as returned by Get-AatWorkingFolder)
 
 ## EXAMPLES
 
 ### -------------------------- EXAMPLE 1 --------------------------
 ```
-cd C:\aat-package-examples
+Get-AatWorkingPackage
 ```
 
-Get-AatWorkingFolder
-
-C:\aat-package-examples
+sample
 
 ## PARAMETERS
 

@@ -1,7 +1,6 @@
 # Package Management
 
-[PackageManagement](.\PackageManagement.md)
-[PackageManagment.Add-VariableDefinition](.\PackageManagment.Add-VariableDefinition.md)
+[Add-VariableDefinition](.\PackageManagment.Add-VariableDefinition.md)
 [PackageManagment.Get-PackageOption](.\PackageManagment.Get-PackageOption.md)
 [PackageManagment.Get-PackagePath](.\PackageManagment.Get-PackagePath.md)
 [PackageManagment.Get-WorkingFolder](.\PackageManagment.Get-WorkingFolder.md)

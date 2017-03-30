@@ -1,8 +1,9 @@
 
-- [Add-VariableDefinition.md.BaseName](.\Add-VariableDefinition.md.Name)
-- [Get-PackageOption.md.BaseName](.\Get-PackageOption.md.Name)
-- [Get-PackagePath.md.BaseName](.\Get-PackagePath.md.Name)
-- [Get-WorkingFolder.md.BaseName](.\Get-WorkingFolder.md.Name)
-- [Get-WorkingPackage.md.BaseName](.\Get-WorkingPackage.md.Name)
-- [Publish-AutomationPackage.md.BaseName](.\Publish-AutomationPackage.md.Name)
 
+
+- [Add-VariableDefinition](.\package-management\Add-VariableDefinition)
+- [Get-PackageOption](.\package-management\Get-PackageOption)
+- [Get-PackagePath](.\package-management\Get-PackagePath)
+- [Get-WorkingFolder](.\package-management\Get-WorkingFolder)
+- [Get-WorkingPackage](.\package-management\Get-WorkingPackage)
+- [Publish-AutomationPackage](.\package-management\Publish-AutomationPackage)

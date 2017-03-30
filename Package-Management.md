@@ -1,8 +1,8 @@
-Cmdlets:
-- [Add-VariableDefinition](Add‒VariableDefinition.md)
-- [Get-PackageOption](Get‒PackageOption.md)
-- [Get-PackagePath](Get‒PackagePath.md)
-- [Get-WorkingFolder](Get‒WorkingFolder.md)
-- [Get-WorkingPackage](Get‒WorkingPackage.md)
-- [Package-Management](Package‒Management.md)
-- [Publish-AutomationPackage](Publish‒AutomationPackage.md)
+
+- [Add-VariableDefinition](AddVariableDefinition.md)
+- [Get-PackageOption](GetPackageOption.md)
+- [Get-PackagePath](GetPackagePath.md)
+- [Get-WorkingFolder](GetWorkingFolder.md)
+- [Get-WorkingPackage](GetWorkingPackage.md)
+- [Package-Management](PackageManagement.md)
+- [Publish-AutomationPackage](PublishAutomationPackage.md)

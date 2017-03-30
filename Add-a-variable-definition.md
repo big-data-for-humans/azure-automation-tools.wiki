@@ -4,10 +4,8 @@ external help file: AzureAutomationTools.PackageManagement-help.xml
 online version: 
 schema: 2.0.0
 ---
--->
-
 # Add-AatVariableDefinition
-
+-->
 ## SYNOPSIS
 
 Adds a variable defintion to an assets file

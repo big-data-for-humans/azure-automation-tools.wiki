@@ -1,10 +1,12 @@
+<!--
 ---
 external help file: AzureAutomationTools.PackageManagement-help.xml
 online version: 
 schema: 2.0.0
 ---
+-->
 
-# Get-AatWorkingFolder
+### Get-AatWorkingFolder
 
 ## SYNOPSIS
 Gets the working folder for packages

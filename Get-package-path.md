@@ -1,10 +1,12 @@
+<!--
 ---
 external help file: AzureAutomationTools.PackageManagement-help.xml
 online version: 
 schema: 2.0.0
 ---
+-->
 
-# Get-AatPackagePath
+### Get-AatPackagePath
 
 ## SYNOPSIS
 {{Fill in the Synopsis}}

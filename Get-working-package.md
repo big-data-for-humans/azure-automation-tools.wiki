@@ -1,10 +1,12 @@
+<!--
 ---
 external help file: AzureAutomationTools.PackageManagement-help.xml
 online version: 
 schema: 2.0.0
 ---
+-->
 
-# Get-AatWorkingPackage
+### Get-AatWorkingPackage
 
 ## SYNOPSIS
 Gets the working package.

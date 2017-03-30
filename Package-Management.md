@@ -1,5 +1,5 @@
 
-- [Add-VariableDefinition](AddVariableDefinition)
+- [Add-VariableDefinition](Adding a variable definition)
 - [Get-PackageOption](GetPackageOption)
 - [Get-PackagePath](GetPackagePath)
 - [Get-WorkingFolder](GetWorkingFolder)

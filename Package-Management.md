@@ -1,5 +1,4 @@
-# Package Management
-
+Cmdlets:
 - [Add-VariableDefinition](Add‒VariableDefinition.md)
 - [Get-PackageOption](Get‒PackageOption.md)
 - [Get-PackagePath](Get‒PackagePath.md)

@@ -7,7 +7,7 @@ schema: 2.0.0
 # Add-AatVariableDefinition
 -->
 
-## Add-AatVariableDefinition
+### Add-AatVariableDefinition
 
 ## SYNOPSIS
 
@@ -18,13 +18,13 @@ Adds a variable defintion to an assets file
 ### Plain
 
 ```Powershell
-Add-VariableDefinition -Name <String> -Value <Object> [-AssetsFileName <String>] [-WhatIf] [-Confirm]
+Add-AatVariableDefinition -Name <String> -Value <Object> [-AssetsFileName <String>] [-WhatIf] [-Confirm]
 ```
 
 ### Encrypted
 
 ```Powershell
-Add-VariableDefinition -Name <String> [-IsEncrypted] [-AssetsFileName <String>] [-WhatIf] [-Confirm]
+Add-AatVariableDefinition -Name <String> [-IsEncrypted] [-AssetsFileName <String>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -36,7 +36,7 @@ Adds a variable defintion to an assets file, by default this use the default ass
 ### Example 1: Add a plaintext variable
 
 ```Powershell
-    PS> Add-VariableDefinition -Name 'plain-value' -Value 'some-value'
+    PS> Add-AatVariableDefinition -Name 'plain-value' -Value 'some-value'
 ```
 
 Adds the variable *simple-value* to the default assets file.
@@ -44,7 +44,7 @@ Adds the variable *simple-value* to the default assets file.
 ### Example 2: Add a enrypted variable
 
 ```Powershell
-    PS> Add-VariableDefinition -Name 'encrypted-value' -Encrypted
+    PS> Add-AatVariableDefinition -Name 'encrypted-value' -Encrypted
 ```
 
 Adds the variable *encrypted-value* to the default assets file. 
@@ -52,7 +52,7 @@ Adds the variable *encrypted-value* to the default assets file.
 ### Example 3: Add a plaintext variable to a specific assets file
 
 ```Powershell
-    PS> Add-VariableDefinition -Name 'simple-value' -Value 'some-value' -AssetsFileName some-assets 
+    PS> Add-AatVariableDefinition -Name 'simple-value' -Value 'some-value' -AssetsFileName some-assets 
 ```
 
 Adds the varaible *simple-value* to the *some-assets* assets file.
@@ -61,7 +61,7 @@ Adds the varaible *simple-value* to the *some-assets* assets file.
 
 ```Powershell
     PS> $ObjectVariable = [pscutomobject]@{StringProperty='lorem'; IntProperty=1}
-    PS> Add-VariableDefinition -Name 'complex-value' -Value $ObjectVariable 
+    PS> Add-AatVariableDefinition -Name 'complex-value' -Value $ObjectVariable 
 ```
 
 Adds the varaible *complex-value* to the default assets file.

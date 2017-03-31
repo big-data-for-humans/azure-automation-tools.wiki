@@ -1,43 +1,38 @@
-<!--
----
-external help file: AzureAutomationTools.PackageManagement-help.xml
-online version: 
-schema: 2.0.0
----
--->
-
-### Get-AatPackageOption
+# Get-PackageOption
 
 ## SYNOPSIS
-Gets the current package options
+
+Gets the current package options.
 
 ## SYNTAX
 
-```
+```Powershell
 Get-PackageOption
 ```
 
 ## DESCRIPTION
-Gets the current package options e.g.
-AssetsFolderName, AssetsFileName, JsonAssetDepth
+
+Gets the current package options e.g. AssetsFolderName, AssetsFileName, JsonAssetDepth.
 
 ## EXAMPLES
 
-### -------------------------- EXAMPLE 1 --------------------------
-```
-Get-AatPackageOption
-```
+### Example 1: Get options
 
-Name                           Value                                                                                                                     
-----                           -----                                                                                                                     
-JsonAssetDepth                 4                                                                                                                         
-RunbooksFolderName             runbooks                                                                                                                  
-ModulesFolderName              modules                                                                                                                   
-Encoding                       UTF8                                                                                                                      
-AssetsFolderName               assets                                                                                                                    
+```Powershell
+PS C:> Get-AatPackageOption
+
+Name                           Value
+----                           -----
+JsonAssetDepth                 4
+RunbooksFolderName             runbooks
+ModulesFolderName              modules
+Encoding                       UTF8
+AssetsFolderName               assets
 AssetsFileName                 assets.json
 
-## PARAMETERS
+```
+
+<!--## PARAMETERS-->
 
 ## INPUTS
 
@@ -51,3 +46,4 @@ AssetsFileName                 assets.json
 
 ## RELATED LINKS
 
+[Set-PackageOption](.)

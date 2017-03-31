@@ -1,35 +1,29 @@
-<!--
----
-external help file: AzureAutomationTools.PackageManagement-help.xml
-online version: 
-schema: 2.0.0
----
--->
-
-### Get-AatPackagePath
+# Get-PackagePath
 
 ## SYNOPSIS
-{{Fill in the Synopsis}}
+
+Gets the package path for the working package.
 
 ## SYNTAX
 
-```
+```Powershell
 Get-PackagePath
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+
+Gets the package path for the working package.
 
 ## EXAMPLES
 
-### Example 1
-```
-PS C:\> {{ Add example code here }}
+### Example 1: Get the package path
+
+```Powershell
+PS C:\> Get-AatPackagePath
+C:\aat-package-examples\example-1
 ```
 
-{{ Add example description here }}
-
-## PARAMETERS
+<!--## PARAMETERS-->
 
 ## INPUTS
 

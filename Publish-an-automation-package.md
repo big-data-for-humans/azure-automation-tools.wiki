@@ -1,11 +1,4 @@
-<!--
----
-external help file: AzureAutomationTools.PackageManagement-help.xml
-online version: 
-schema: 2.0.0
----
--->
-### Publish-AatAutomationPackage
+# Publish-AutomationPackage
 
 ## SYNOPSIS
 
@@ -20,7 +13,6 @@ Publish-AutomationPackage [-ResourceGroupName] <String> [-AutomationAccountName]
 ```
 
 ## DESCRIPTION
-
 Deploys automation resources: runbooks, modules and assets (variables & credentials) to an automation
 account.
 

@@ -1,39 +1,30 @@
-<!--
----
-external help file: AzureAutomationTools.PackageManagement-help.xml
-online version: 
-schema: 2.0.0
----
--->
-
-### Get-AatWorkingFolder
+# Get-WorkingFolder
 
 ## SYNOPSIS
-Gets the working folder for packages
+
+Gets the working folder for packages.
 
 ## SYNTAX
 
-```
+```Powershell
 Get-WorkingFolder
 ```
 
 ## DESCRIPTION
-Gets the working folder for packages. 
-This defaults to the the current working folder, 
-unless explicitly set using Set-AatWorkingFolder
+
+Gets the working folder for packages. This defaults to the the current working folder  
+unless explicitly set using *Set-AatWorkingFolder*.
 
 ## EXAMPLES
 
-### -------------------------- EXAMPLE 1 --------------------------
+### Example 1: Get the working folder
+
+```Powershell
+PS C:\> Get-AatWorkingFolder
+C:\aat-package-examples\
 ```
-cd C:\aat-package-examples
-```
 
-Get-AatWorkingFolder
-
-C:\aat-package-examples
-
-## PARAMETERS
+<!--## PARAMETERS-->
 
 ## INPUTS
 
@@ -43,7 +34,8 @@ C:\aat-package-examples
 
 ### System.String
 
-## NOTES
+<!--## NOTES-->
 
 ## RELATED LINKS
 
+[Set-AatWorkingFolder](.)

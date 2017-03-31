@@ -1,17 +1,8 @@
-<!--
----
-external help file: AzureAutomationTools.PackageManagement-help.xml
-online version: 
-schema: 2.0.0
----
-# Add-AatVariableDefinition
--->
-
-### Add-AatVariableDefinition
+# Add-VariableDefinition
 
 ## SYNOPSIS
 
-Adds a variable defintion to an assets file
+Adds a variable defintion to an assets file.
 
 ## SYNTAX
 
@@ -29,38 +20,38 @@ Add-AatVariableDefinition -Name <String> [-IsEncrypted] [-AssetsFileName <String
 
 ## DESCRIPTION
 
-Adds a variable defintion to an assets file, by default this use the default assests file for the project, but can be overriden by specifying the name of another assets file
+Adds a variable defintion to an assets file, by default this use the default assests file for the project, but can be overriden by specifying the name of another assets file.
 
 ## EXAMPLES
 
 ### Example 1: Add a plaintext variable
 
 ```Powershell
-    PS> Add-AatVariableDefinition -Name 'plain-value' -Value 'some-value'
+    PS> Add-AatVariableDefinition -Name 'plain-value' -Value 'some value'
 ```
 
-Adds the variable *simple-value* to the default assets file.
+Adds the variable *plain-value* to the default assets file.
 
 ### Example 2: Add a enrypted variable
 
 ```Powershell
-    PS> Add-AatVariableDefinition -Name 'encrypted-value' -Encrypted
+    PS> Add-AatVariableDefinition -Name 'encrypted-value' -IsEncrypted
 ```
 
-Adds the variable *encrypted-value* to the default assets file. 
+Adds the variable *encrypted-value* to the default assets file.
 
 ### Example 3: Add a plaintext variable to a specific assets file
 
 ```Powershell
-    PS> Add-AatVariableDefinition -Name 'simple-value' -Value 'some-value' -AssetsFileName some-assets 
+    PS> Add-AatVariableDefinition -Name 'simple-value' -Value 'some-value' -AssetsFileName some-assets
 ```
 
 Adds the varaible *simple-value* to the *some-assets* assets file.
 
-### Example 3: Add a complex variable
+### Example 4: Add a complex variable
 
 ```Powershell
-    PS> $ObjectVariable = [pscutomobject]@{StringProperty='lorem'; IntProperty=1}
+    PS> $ObjectVariable = [pscutomobject]@{StringProperty = 'lorem'; IntProperty = 1; ObjectProperty = [pscutomobject]@{StringProperty='Ipsum';FloatProperty = 17.3}
     PS> Add-AatVariableDefinition -Name 'complex-value' -Value $ObjectVariable 
 ```
 
@@ -173,8 +164,8 @@ Accept wildcard characters: False
 
 ### System.Object
 
-## NOTES
+<!--## NOTES-->
 
 ## RELATED LINKS
 
-(New-AssetsFile)[]
+[New-AssetsFile](.)

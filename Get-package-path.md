@@ -1,4 +1,4 @@
-﻿# Get-PackagePath
+﻿# Get-AatPackagePath
 
 ## SYNOPSIS
 
@@ -7,7 +7,7 @@ Gets the package path for the working package.
 ## SYNTAX
 
 ```Powershell
-Get-PackagePath
+Get-AatPackagePath
 ```
 
 ## DESCRIPTION

@@ -7,7 +7,7 @@ Gets the working folder for packages.
 ## SYNTAX
 
 ```Powershell
-Get-WorkingFolder
+Get-AatWorkingFolder
 ```
 
 ## DESCRIPTION
@@ -38,4 +38,4 @@ C:\aat-package-examples\
 
 ## RELATED LINKS
 
-[Set-AatWorkingFolder](.)
+[Set-AatWorkingFolder](Set-working-folder)

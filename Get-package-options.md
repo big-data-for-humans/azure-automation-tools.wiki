@@ -1,4 +1,4 @@
-﻿# Get-PackageOption
+﻿# Get-AatPackageOption
 
 ## SYNOPSIS
 
@@ -7,7 +7,7 @@ Gets the current package options.
 ## SYNTAX
 
 ```Powershell
-Get-PackageOption
+Get-AatPackageOption
 ```
 
 ## DESCRIPTION
@@ -46,4 +46,4 @@ AssetsFileName                 assets.json
 
 ## RELATED LINKS
 
-[Set-AatPackageOption](.)
+[Set-AatPackageOption](Set-package-options)

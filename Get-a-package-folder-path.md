@@ -118,6 +118,6 @@ Accept wildcard characters: False
 
 [Get-AatWorkingPackage](Get-working-package)
 
-[Set-AatWorkingFolder](.)
+[Set-AatWorkingFolder](Set-working-folder)
 
-[Set-AatWorkingPackage](.)
+[Set-AatWorkingPackage](Set-working-package)

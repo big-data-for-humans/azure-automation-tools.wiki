@@ -181,9 +181,9 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[Add-AatVariableDefintion](.)
+[Add-AatVariableDefintion](Add-a-variable-definition)
 
-[Set-AatWorkingFolder](Add-a-variable-definition)
+[Set-AatWorkingFolder](.)
 
 [Get-AatPackageOption](Get-package-options)
 

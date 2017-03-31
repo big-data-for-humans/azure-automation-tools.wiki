@@ -1,4 +1,4 @@
-# New-VariableDefinition
+﻿# New-VariableDefinition
 
 ## SYNOPSIS
 {{Fill in the Synopsis}}

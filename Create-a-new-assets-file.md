@@ -1,4 +1,4 @@
-# New-AssetsFile
+﻿# New-AatAssetsFile
 
 ## SYNOPSIS
 
@@ -9,13 +9,13 @@ Creates a new assets file in the assets folder for the working package.
 ### ChooseAssets
 
 ```Powershell
-New-AssetsFile [-Name <String>] [-IncludeVariables] [-IncludeCredentials [-IncludeCertificates] [-IncludeConnections] [-WhatIf] [-Confirm]
+New-AatAssetsFile [-Name <String>] [-IncludeVariables] [-IncludeCredentials [-IncludeCertificates] [-IncludeConnections] [-WhatIf] [-Confirm]
 ```
 
 ### AllAssets
 
 ```Powershell
-New-AssetsFile [-Name <String>] [-All] [-WhatIf] [-Confirm]
+New-AatAssetsFile [-Name <String>] [-All] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -199,7 +199,7 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[New-AutomationPackage](.)
+[New-AatAutomationPackage](Create-a-new-automation-pacakge)
 
-[Add-AatVariableDefinition](.)
+[Add-AatVariableDefinition](Add-a-variable-definition)
 

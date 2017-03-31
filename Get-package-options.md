@@ -1,4 +1,4 @@
-# Get-PackageOption
+﻿# Get-PackageOption
 
 ## SYNOPSIS
 
@@ -46,4 +46,4 @@ AssetsFileName                 assets.json
 
 ## RELATED LINKS
 
-[Set-PackageOption](.)
+[Set-AatPackageOption](.)

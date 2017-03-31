@@ -1,4 +1,4 @@
-# Add-VariableDefinition
+﻿# Add-AatVariableDefinition
 
 ## SYNOPSIS
 
@@ -168,4 +168,4 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[New-AssetsFile](.)
+[New-AatAssetsFile](Create-a-new-assets-file)

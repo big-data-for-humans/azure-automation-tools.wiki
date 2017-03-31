@@ -1,4 +1,4 @@
-# Get-WorkingPackage
+﻿# Get-AatWorkingPackage
 
 ## SYNOPSIS
 
@@ -7,7 +7,7 @@ Gets the working package.
 ## SYNTAX
 
 ```Powershell
-Get-WorkingPackage
+Get-AatWorkingPackage
 ```
 
 ## DESCRIPTION
@@ -38,4 +38,4 @@ example-1
 
 ## RELATED LINKS
 
-Get-AatWorkingFolder
+[Get-AatWorkingFolder](Get-working-folder)

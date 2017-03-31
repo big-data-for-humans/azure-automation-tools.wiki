@@ -1,4 +1,4 @@
-# Publish-AutomationPackage
+﻿# Publish-AutomationPackage
 
 ## SYNOPSIS
 

@@ -1,4 +1,4 @@
-# Get-PackageFolderPath
+﻿# Get-AatPackageFolderPath
 
 ## SYNOPSIS
 
@@ -9,19 +9,19 @@ Gets the specified package folder path.
 ### Assets
 
 ```Powershell
-Get-PackageFolderPath -Assets
+Get-AatPackageFolderPath -Assets
 ```
 
 ### Modules
 
 ```Powershell
-Get-PackageFolderPath -Modules
+Get-AatPackageFolderPath -Modules
 ```
 
 ### Runbooks
 
 ```Powershell
-Get-PackageFolderPath -Runbooks
+Get-AatPackageFolderPath -Runbooks
 ```
 
 ## DESCRIPTION
@@ -33,21 +33,21 @@ Gets the specifed package folder path - this is a concatenation of Get-WorkingFo
 ### Example 1: Get Assets folder path
 
 ```Powershell
-PS C:\> Get-PackageFolderPath -Assets
+PS C:\> Get-AatPackageFolderPath -Assets
 C:\aat-package-examples\example-1\assets
 ```
 
 ### Example 2: Get Modules folder path
 
 ```Powershell
-PS C:\> Get-PackageFolderPath -Modules
+PS C:\> Get-AatPackageFolderPath -Modules
 C:\aat-package-examples\example-1\Modules
 ```
 
 ### Example 3: Get Runbooks folder path
 
 ```Powershell
-PS C:\> Get-PackageFolderPath -Runbooks
+PS C:\> Get-AatPackageFolderPath -Runbooks
 C:\aat-package-examples\example-1\Runbooks
 PS C:\>
 ```
@@ -114,10 +114,10 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[Get-WorkingFolder](.)
+[Get-AatWorkingFolder](Get-working-folder)
 
-[Get-WorkingPackage](.)
+[Get-AatWorkingPackage](Get-working-package)
 
-[Set-WorkingFolder](.)
+[Set-AatWorkingFolder](.)
 
-[Set-WorkingPackage](.)
+[Set-AatWorkingPackage](.)

@@ -1,4 +1,4 @@
-# New-AutomationPackage
+﻿# New-AatAutomationPackage
 
 ## SYNOPSIS
 
@@ -7,7 +7,7 @@ Creates a new package in the package working folder.
 ## SYNTAX
 
 ```Powershell
-New-AutomationPackage [-Name] <String> [-DontCreateAssetsFile] [-IncludeSamples] [-WhatIf] [-Confirm]
+New-AatAutomationPackage [-Name] <String> [-DontCreateAssetsFile] [-IncludeSamples] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -181,10 +181,10 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
-[Add-AatVariableDefintion](.)
-
+[Add-AatVariableDefinition](Add-a-variable-definition)
+ 
 [Set-AatWorkingFolder](.)
 
-[Get-AatPackageOption](.)
+[Get-AatPackageOption](Get-package-options)
 
 [Set-AatPackageOption](.)

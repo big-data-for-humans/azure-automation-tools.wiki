@@ -181,10 +181,19 @@ Accept wildcard characters: False
 
 ## RELATED LINKS
 
+<<<<<<< HEAD
 [Add-AatVariableDefinition](Add-a-variable-definition)
  
+=======
+[Add-AatVariableDefintion](Add-a-variable-definition)
+
+>>>>>>> fe5de3b75eba9e24cac4408fbe2c2cd254c4c644
 [Set-AatWorkingFolder](.)
 
 [Get-AatPackageOption](Get-package-options)
 
+<<<<<<< HEAD
 [Set-AatPackageOption](.)
+=======
+[Set-AatPackageOption](Set-package-options)
+>>>>>>> fe5de3b75eba9e24cac4408fbe2c2cd254c4c644

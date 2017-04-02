@@ -1,27 +1,31 @@
 ﻿# Set-AatWorkingPackage
 
 ## SYNOPSIS
+
 Sets the working package.
 
 ## SYNTAX
 
-```
+```Powershell
 Set-AatWorkingPackage -PackageName <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
+
 Sets the working package - this must be a folder in the working package folder
 
 ## EXAMPLES
 
 ### Example 1: Set the working package
-```
+
+```Powershell
 PS C:\> Set-AatWorkingPackage -PackageName example
 ```
 
 ## PARAMETERS
 
 ### -Confirm
+
 Prompts you for confirmation before running the cmdlet.
 
 ```yaml
@@ -37,12 +41,13 @@ Accept wildcard characters: False
 ```
 
 ### -PackageName
+
 Specifies the name of the working package.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: 
+Aliases:
 
 Required: True
 Position: Named
@@ -52,6 +57,7 @@ Accept wildcard characters: False
 ```
 
 ### -WhatIf
+
 Shows what would happen if the cmdlet runs.
 The cmdlet is not run.
 
@@ -68,6 +74,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
+
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
@@ -77,9 +84,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ### System.String
-<!--## NOTES-->
-
-## NOTES
 
 ## RELATED LINKS
 

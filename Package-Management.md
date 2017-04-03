@@ -15,3 +15,5 @@ Cmdlets/Functions:
 - [Set-AatWorkingFolder](Set-working-folder)
 - [Set-AatWorkingPackage](Set-working-package)
 - [Test-AatAutomationPackage](Test-an-automation-package)
+
+[Release Notes](Release-Notes)

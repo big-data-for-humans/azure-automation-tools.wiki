@@ -1,5 +1,7 @@
-
+﻿
 Cmdlets/Functions:
+
+<!--toc-start-->
 
 - [Add-AatPackageVariable](Add-a-variable-definition)
 - [Get-AatPackageFolderPath](Get-a-package-folder-path)
@@ -15,3 +17,9 @@ Cmdlets/Functions:
 - [Set-AatWorkingFolder](Set-working-folder)
 - [Set-AatWorkingPackage](Set-working-package)
 - [Test-AatAutomationPackage](Test-an-automation-package)
+
+<!--toc-end-->
+
+
+
+

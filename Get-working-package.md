@@ -19,7 +19,7 @@ the working package folder (i.e. as returned by Get-AatWorkingFolder)
 
 ### Example 1: Get the working package
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatWorkingPackage
 example-1
 ```

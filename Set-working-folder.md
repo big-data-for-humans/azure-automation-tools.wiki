@@ -18,7 +18,7 @@ Sets the working packages folder, this folder will continue to be used regardles
 
 ### Example 1: Set the working folder
 
-```Powershell
+```PowerShell
 PS C:\> Set-AatWorkingFolder -Path c:\aat-package-examples
 ```
 

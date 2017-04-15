@@ -19,7 +19,7 @@ unless explicitly set using *Set-AatWorkingFolder*.
 
 ### Example 1: Get the working folder
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatWorkingFolder
 C:\aat-package-examples\
 ```

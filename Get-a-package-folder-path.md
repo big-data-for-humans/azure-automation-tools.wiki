@@ -32,21 +32,21 @@ Gets the specifed package folder path - this is a concatenation of Get-WorkingFo
 
 ### Example 1: Get Assets folder path
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatPackageFolderPath -Assets
 C:\aat-package-examples\example-1\assets
 ```
 
 ### Example 2: Get Modules folder path
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatPackageFolderPath -Modules
 C:\aat-package-examples\example-1\Modules
 ```
 
 ### Example 3: Get Runbooks folder path
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatPackageFolderPath -Runbooks
 C:\aat-package-examples\example-1\Runbooks
 PS C:\>

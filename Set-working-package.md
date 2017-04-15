@@ -18,7 +18,7 @@ Sets the working package - this must be a folder in the working package folder
 
 ### Example 1: Set the working package
 
-```Powershell
+```PowerShell
 PS C:\> Set-AatWorkingPackage -PackageName example
 ```
 

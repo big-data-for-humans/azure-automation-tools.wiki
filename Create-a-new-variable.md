@@ -26,7 +26,7 @@ Creates a new variable.
 
 ### Example 1: Create a variable
 
-```Powershell
+```PowerShell
 PS C:\> New-AatPackageVariable -Name var -Value 1
 
 Name IsEncrypted Value
@@ -36,7 +36,7 @@ var        False     1
 
 ### Example 2: Create an encrypted variable
 
-```Powershell
+```PowerShell
 PS C:\> New-AatPackageVariable -Name var -IsEncrypted
 
 Name IsEncrypted Value
@@ -48,7 +48,7 @@ Note: Values are not supported for encypted variables. These must be set securel
 
 ### Example 3: Create a variable as json
 
-```Powershell
+```PowerShell
 PS C:\> New-AatPackageVariable -Name var -Value 1 -AsJson
 {
     "Name":  "var",

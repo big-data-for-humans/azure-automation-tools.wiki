@@ -18,7 +18,7 @@ Gets the current package options e.g. AssetsFolderName, AssetsFileName, JsonAsse
 
 ### Example 1: Get options
 
-```Powershell
+```PowerShell
 PS C:> Get-AatPackageOption
 
 Name                           Value

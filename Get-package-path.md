@@ -18,7 +18,7 @@ Gets the package path for the working package.
 
 ### Example 1: Get the package path
 
-```Powershell
+```PowerShell
 PS C:\> Get-AatPackagePath
 C:\aat-package-examples\example-1
 ```

@@ -3,6 +3,7 @@ Cmdlets/Functions:
 
 <!--toc-start-->
 
+- [Release Notes](Release-Notes)
 - [Add-AatPackageVariable](Add-a-variable-definition)
 - [Get-AatPackageFolderPath](Get-a-package-folder-path)
 - [Get-AatPackageOption](Get-package-options)
@@ -18,12 +19,6 @@ Cmdlets/Functions:
 - [Set-AatWorkingPackage](Set-working-package)
 - [Test-AatAutomationPackage](Test-an-automation-package)
 
-<<<<<<< HEAD
-<!--toc-end-->
 
 
 
-
-=======
-[Release Notes](Release-Notes)
->>>>>>> aa4ac65fb636ba76586741c0fe4f7c3846731f0e
